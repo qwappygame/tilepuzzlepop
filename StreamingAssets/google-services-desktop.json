@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "172173215135",
+    "project_id": "tile-puzzle-pop",
+    "storage_bucket": "tile-puzzle-pop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172173215135:android:493ae5c57a01fc7d6ce9aa",
+        "android_client_info": {
+          "package_name": "com.qwappy.gbtm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgu744bL-d5ZNuW5TVHzT2EIct8-IPoK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
