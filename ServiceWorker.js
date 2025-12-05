@@ -1,9 +1,9 @@
 const cacheName = "qwappy-Tile Puzzle Pop-1.0.0";
 const contentToCache = [
     "Build/TossBuild.loader.js",
-    "Build/TossBuild.framework.js.gz",
-    "Build/TossBuild.data.gz",
-    "Build/TossBuild.wasm.gz",
+    "Build/TossBuild.framework.js",
+    "Build/TossBuild.data",
+    "Build/TossBuild.wasm",
     "TemplateData/style.css"
 
 ];
